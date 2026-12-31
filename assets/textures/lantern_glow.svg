@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <rect width="32" height="32" fill="none"/>
+  <g opacity="0.18">
+    <rect x="5" y="5" width="22" height="22" fill="#f6b83f">
+      <animate attributeName="opacity" values="0.12;0.22;0.15;0.2;0.12" dur="2.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="8" y="8" width="16" height="16" fill="#ffd96a">
+      <animate attributeName="opacity" values="0.12;0.28;0.18;0.24;0.12" dur="1.7s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="10" y="9" width="12" height="14" fill="#8a4b24"/>
+  <rect x="12" y="11" width="8" height="10" fill="#f4a62a">
+    <animate attributeName="fill" values="#f4a62a;#ffd45b;#e98922;#ffd45b;#f4a62a" dur="1.15s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="14" y="13" width="4" height="6" fill="#fff1a8">
+    <animate attributeName="opacity" values="0.8;1;0.7;1;0.8" dur="0.9s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="9" y="8" width="14" height="2" fill="#5a321f"/>
+  <rect x="9" y="22" width="14" height="2" fill="#5a321f"/>
+  <rect x="12" y="7" width="8" height="2" fill="#6e3a20"/>
+</svg>
